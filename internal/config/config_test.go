@@ -135,7 +135,7 @@ func TestLoad_NoAPIKey(t *testing.T) {
 
 	// Assert
 	require.Error(t, err)
-	assert.Contains(t, err.Error(), "API API key not found")
+	assert.Contains(t, err.Error(), "API key not found")
 	assert.Nil(t, config)
 }
 

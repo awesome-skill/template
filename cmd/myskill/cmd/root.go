@@ -4,6 +4,7 @@ import (
 	"fmt"
 	"os"
 
+	"github.com/awesome-skill/template/internal/version"
 	"github.com/spf13/cobra"
 )
 
@@ -25,7 +26,7 @@ This template provides:
 - Command structure and examples
 
 Replace "myskill" with your actual skill name and implement your commands.`,
-	Version: "0.1.0",
+	Version: version.Version,
 }
 
 // Execute adds all child commands to the root command and sets flags appropriately.
